@@ -102,6 +102,7 @@
     "Erro ou travamento": ["Resolução de problemas do Windows", "Formatação de computador", "Formatação de notebook"],
     "Internet ou Wi-Fi": ["Configuração de roteador", "Configuração de rede local"],
     "Impressora": ["Configuração de impressora Wi-Fi", "Compartilhamento de impressora em rede"],
+    "Instalar programas": ["Instalação e configuração de programas e softwares", "Instalação e configuração do pacote Office", "Instalação de drivers"],
     "Minha empresa": SERVICOS.filter((x) => x.cat === "empresas").map((x) => x.nome),
   };
   const problemas = $("problemas");
