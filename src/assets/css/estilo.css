@@ -143,3 +143,8 @@ footer{background:var(--marinho);color:#d5def0;border:0}
 .foto-capa{display:none}
 @media (min-width:900px){.foto-capa{display:block;width:100%;max-width:420px;height:auto;border-radius:10px;justify-self:end}}
 .pe{gap:8px}.pe .preco{width:100%}.pe .botao{margin-right:auto}.pe .botao{order:-0}
+
+/* grade de problemas: 2 x 4 no celular, 4 x 2 no computador */
+#problemas{max-width:none;grid-auto-rows:1fr;gap:10px}
+#problemas button{min-height:56px;font-size:1rem}
+@media (min-width:760px){#problemas{grid-template-columns:repeat(4,minmax(0,1fr))}}
